@@ -21,6 +21,13 @@
 - [X] Edge cases are identified
 - [X] Scope is clearly bounded
 - [X] Dependencies and assumptions identified
+- [ ] TR-001: Application execution model is clearly defined.
+- [ ] TR-002: Python package root is clearly defined.
+- [ ] TR-003: Internal import rules are clearly defined.
+- [ ] TR-004: Relative imports are explicitly disallowed.
+- [ ] TR-005: Direct execution of files inside src/ is prohibited.
+- [ ] TR-006: All Python packages include __init__.py files.
+- [ ] TR-007: Code runnable without modifying PYTHONPATH.
 
 ## Feature Readiness
 

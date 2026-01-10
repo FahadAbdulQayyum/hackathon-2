@@ -82,6 +82,16 @@ As a user, I want to delete a todo item, so that I can remove completed or unwan
 -   **FR-006**: The system MUST return a clear error message for invalid input (e.g., non-existent ID, empty title).
 -   **FR-007**: The business logic MUST be separated from the presentation layer (CLI) and the data storage layer.
 
+### Technical Requirements
+
+-   **TR-001**: The application MUST be executed from the project root using: `python -m src.main`.
+-   **TR-002**: The `src/` directory MUST be treated as the Python package root.
+-   **TR-003**: All internal imports MUST be absolute imports starting from `src`.
+-   **TR-004**: Relative imports are NOT allowed.
+-   **TR-005**: Direct execution of files inside `src/` is prohibited.
+-   **TR-006**: All Python packages MUST include `__init__.py` files.
+-   **TR-007**: The generated code MUST be runnable without modifying `PYTHONPATH`.
+
 ### Key Entities *(include if feature involves data)*
 
 -   **Todo**: Represents a single task. It has the following attributes:
