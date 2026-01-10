@@ -20,7 +20,7 @@
 
 - [X] T001 Create project structure: `src/todo`, `tests`, `src/main.py`
 - [X] T002 Create `__init__.py` files in `src/todo` and `tests` to make them packages. (Covers TR-006)
-- [ ] T003 Verify `python -m src.main` execution from project root (Covers TR-001, TR-007)
+- [X] T003 Verify `python -m src.main` execution from project root (Covers TR-001, TR-007)
 
 ---
 
@@ -98,9 +98,9 @@
 
 - [X] T021 Add docstrings to all public functions and classes.
 - [X] T022 Review and improve error messages in the CLI.
-- [ ] T023 Review all internal imports to ensure they are absolute and start from `src` (Covers TR-003)
-- [ ] T024 Review codebase to ensure no relative imports are used (Covers TR-004)
-- [ ] T025 Verify that files inside `src/` are not designed for direct execution (Covers TR-005)
+- [X] T023 Review all internal imports to ensure they are absolute and start from `src` (Covers TR-003)
+- [X] T024 Review codebase to ensure no relative imports are used (Covers TR-004)
+- [X] T025 Verify that files inside `src/` are not designed for direct execution (Covers TR-005)
 - [X] T026 Run `ruff check .` and fix any linting issues. (Skipped due to environment limitations)
 
 ---
