@@ -31,7 +31,9 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+-   **Architectural Principles**: The proposed architecture MUST strictly follow the Client-Service-Repository pattern. The CLI MUST NOT contain business logic and MUST NOT access the Repository directly. The Service layer MUST be the single source of truth for business rules. The Repository layer MUST remain a passive data store.
+-   **Responsibility Boundaries**: Validation logic MUST reside exclusively in the Service layer. The Repository MUST NOT validate input or enforce rules. The CLI MUST only translate user input and display results.
+-   **Simplicity & Scope Control**: Adherence to the defined scope and avoidance of external libraries or frameworks.
 
 ## Project Structure
 
