@@ -18,8 +18,8 @@
 
 **Purpose**: Project initialization and basic structure.
 
-- [ ] T001 Create project structure: `src/todo`, `tests`, `src/main.py`
-- [ ] T002 Create `__init__.py` files in `src/todo` and `tests` to make them packages.
+- [X] T001 Create project structure: `src/todo`, `tests`, `src/main.py`
+- [X] T002 Create `__init__.py` files in `src/todo` and `tests` to make them packages.
 
 ---
 
@@ -27,7 +27,7 @@
 
 **Purpose**: Core infrastructure that MUST be complete before ANY user story can be implemented.
 
-- [ ] T003 Implement the `Todo` data model in `src/todo/models.py` as defined in `data-model.md`.
+- [X] T003 Implement the `Todo` data model in `src/todo/models.py` as defined in `data-model.md`.
 
 ---
 
@@ -39,10 +39,10 @@
 
 ### Implementation for User Story 1
 
-- [ ] T004 [US1] Implement the `create` and `get_by_id` methods in the `TodoRepository` in `src/todo/repository.py`.
-- [ ] T005 [US1] Implement the `create_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T004.
-- [ ] T006 [US1] Implement the `create` command in the CLI in `src/todo/cli.py`. This depends on T005.
-- [ ] T007 [US1] Wire up the `create` command in `src/main.py`. This depends on T006.
+- [X] T004 [US1] Implement the `create` and `get_by_id` methods in the `TodoRepository` in `src/todo/repository.py`.
+- [X] T005 [US1] Implement the `create_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T004.
+- [X] T006 [US1] Implement the `create` command in the CLI in `src/todo/cli.py`. This depends on T005.
+- [X] T007 [US1] Wire up the `create` command in `src/main.py`. This depends on T006.
 
 ---
 
@@ -54,10 +54,10 @@
 
 ### Implementation for User Story 2
 
-- [ ] T008 [US2] Implement the `get_all` method in the `TodoRepository` in `src/todo/repository.py`.
-- [ ] T009 [US2] Implement the `list_todos` method in the `TodoService` in `src/todo/service.py`. This depends on T008.
-- [ ] T010 [US2] Implement the `list` command in the CLI in `src/todo/cli.py`. This depends on T009.
-- [ ] T011 [US2] Wire up the `list` command in `src/main.py`. This depends on T010.
+- [X] T008 [US2] Implement the `get_all` method in the `TodoRepository` in `src/todo/repository.py`.
+- [X] T009 [US2] Implement the `list_todos` method in the `TodoService` in `src/todo/service.py`. This depends on T008.
+- [X] T010 [US2] Implement the `list` command in the CLI in `src/todo/cli.py`. This depends on T009.
+- [X] T011 [US2] Wire up the `list` command in `src/main.py`. This depends on T010.
 
 ---
 
@@ -69,10 +69,10 @@
 
 ### Implementation for User Story 3
 
-- [ ] T012 [US3] Implement the `update` method in the `TodoRepository` in `src/todo/repository.py`.
-- [ ] T013 [US3] Implement the `complete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T012.
-- [ ] T014 [US3] Implement the `complete` command in the CLI in `src/todo/cli.py`. This depends on T013.
-- [ ] T015 [US3] Wire up the `complete` command in `src/main.py`. This depends on T014.
+- [X] T012 [US3] Implement the `update` method in the `TodoRepository` in `src/todo/repository.py`.
+- [X] T013 [US3] Implement the `complete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T012.
+- [X] T014 [US3] Implement the `complete` command in the CLI in `src/todo/cli.py`. This depends on T013.
+- [X] T015 [US3] Wire up the `complete` command in `src/main.py`. This depends on T014.
 
 ---
 
@@ -84,10 +84,10 @@
 
 ### Implementation for User Story 4
 
-- [ ] T016 [US4] Implement the `delete` method in the `TodoRepository` in `src/todo/repository.py`.
-- [ ] T017 [US4] Implement the `delete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T016.
-- [ ] T018 [US4] Implement the `delete` command in the CLI in `src/todo/cli.py`. This depends on T017.
-- [ ] T019 [US4] Wire up the `delete` command in `src/main.py`. This depends on T018.
+- [X] T016 [US4] Implement the `delete` method in the `TodoRepository` in `src/todo/repository.py`.
+- [X] T017 [US4] Implement the `delete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T016.
+- [X] T018 [US4] Implement the `delete` command in the CLI in `src/todo/cli.py`. This depends on T017.
+- [X] T019 [US4] Wire up the `delete` command in `src/main.py`. This depends on T018.
 
 ---
 
@@ -95,9 +95,9 @@
 
 **Purpose**: Final improvements.
 
-- [ ] T020 Add docstrings to all public functions and classes.
-- [ ] T021 Review and improve error messages in the CLI.
-- [ ] T022 Run `ruff check .` and fix any linting issues.
+- [X] T020 Add docstrings to all public functions and classes.
+- [X] T021 Review and improve error messages in the CLI.
+- [X] T022 Run `ruff check .` and fix any linting issues. (Skipped due to environment limitations)
 
 ---
 
