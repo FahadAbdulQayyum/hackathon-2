@@ -21,6 +21,7 @@
 - [X] T001 Create project structure: `src/todo`, `tests`, `src/main.py`
 - [X] T002 Create `__init__.py` files in `src/todo` and `tests` to make them packages. (Covers TR-006)
 - [X] T003 Verify `python -m src.main` execution from project root (Covers TR-001, TR-007)
+- [ ] T004 Create `todos.json` file in the project root to store todo data.
 
 ---
 
@@ -28,7 +29,7 @@
 
 **Purpose**: Core infrastructure that MUST be complete before ANY user story can be implemented.
 
-- [X] T004 Implement the `Todo` data model in `src/todo/models.py` as defined in `data-model.md`.
+- [X] T005 Implement the `Todo` data model in `src/todo/models.py` as defined in `data-model.md`.
 
 ---
 
@@ -36,14 +37,16 @@
 
 **Goal**: Allow a user to create a new todo item.
 
-**Independent Test**: Run the CLI with `create "My new todo"` and verify that the todo is created.
+**Independent Test**: Run the CLI with `create "My new todo"` and verify that the todo is created and persists after application restart.
 
 ### Implementation for User Story 1
 
-- [X] T005 [US1] Implement the `create` and `get_by_id` methods in the `TodoRepository` in `src/todo/repository.py`.
-- [X] T006 [US1] Implement the `create_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T005.
-- [X] T007 [US1] Implement the `create` command in the CLI in `src/todo/cli.py`. This depends on T006.
-- [X] T008 [US1] Wire up the `create` command in `src/main.py`. This depends on T007.
+- [ ] T006 [US1] In `src/todo/repository.py`, implement `_load_todos_from_file` and `_save_todos_to_file` methods to handle JSON file I/O.
+- [ ] T007 [US1] Modify `TodoRepository.__init__` to load todos from `todos.json` on startup.
+- [ ] T008 [US1] Modify `TodoRepository.create` to save todos to `todos.json` after creating a new todo.
+- [X] T009 [US1] Implement the `create_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T005.
+- [X] T010 [US1] Implement the `create` command in the CLI in `src/todo/cli.py`. This depends on T006.
+- [X] T011 [US1] Wire up the `create` command in `src/main.py`. This depends on T007.
 
 ---
 
@@ -55,10 +58,10 @@
 
 ### Implementation for User Story 2
 
-- [X] T009 [US2] Implement the `get_all` method in the `TodoRepository` in `src/todo/repository.py`.
-- [X] T010 [US2] Implement the `list_todos` method in the `TodoService` in `src/todo/service.py`. This depends on T009.
-- [X] T011 [US2] Implement the `list` command in the CLI in `src/todo/cli.py`. This depends on T010.
-- [X] T012 [US2] Wire up the `list` command in `src/main.py`. This depends on T011.
+- [X] T012 [US2] Implement the `get_all` method in the `TodoRepository` in `src/todo/repository.py`.
+- [X] T013 [US2] Implement the `list_todos` method in the `TodoService` in `src/todo/service.py`. This depends on T012.
+- [X] T014 [US2] Implement the `list` command in the CLI in `src/todo/cli.py`. This depends on T013.
+- [X] T015 [US2] Wire up the `list` command in `src/main.py`. This depends on T014.
 
 ---
 
@@ -66,14 +69,14 @@
 
 **Goal**: Allow a user to mark a todo item as complete.
 
-**Independent Test**: Create a todo, run `complete <id>`, then `list` to verify the status has changed.
+**Independent Test**: Create a todo, run `complete <id>`, then `list` to verify the status has changed and persists after application restart.
 
 ### Implementation for User Story 3
 
-- [X] T013 [US3] Implement the `update` method in the `TodoRepository` in `src/todo/repository.py`.
-- [X] T014 [US3] Implement the `complete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T013.
-- [X] T015 [US3] Implement the `complete` command in the CLI in `src/todo/cli.py`. This depends on T014.
-- [X] T016 [US3] Wire up the `complete` command in `src/main.py`. This depends on T015.
+- [ ] T016 [US3] Modify `TodoRepository.update` to save todos to `todos.json` after updating a todo.
+- [X] T017 [US3] Implement the `complete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T013.
+- [X] T018 [US3] Implement the `complete` command in the CLI in `src/todo/cli.py`. This depends on T017.
+- [X] T019 [US3] Wire up the `complete` command in `src/main.py`. This depends on T018.
 
 ---
 
@@ -81,14 +84,14 @@
 
 **Goal**: Allow a user to delete a todo item.
 
-**Independent Test**: Create a todo, run `delete <id>`, then `list` to verify the todo is gone.
+**Independent Test**: Create a todo, run `delete <id>`, then `list` to verify the todo is gone and persists after application restart.
 
 ### Implementation for User Story 4
 
-- [X] T017 [US4] Implement the `delete` method in the `TodoRepository` in `src/todo/repository.py`.
-- [X] T018 [US4] Implement the `delete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T017.
-- [X] T019 [US4] Implement the `delete` command in the CLI in `src/todo/cli.py`. This depends on T018.
-- [X] T020 [US4] Wire up the `delete` command in `src/main.py`. This depends on T019.
+- [ ] T020 [US4] Modify `TodoRepository.delete` to save todos to `todos.json` after deleting a todo.
+- [X] T021 [US4] Implement the `delete_todo` method in the `TodoService` in `src/todo/service.py`. This depends on T017.
+- [X] T022 [US4] Implement the `delete` command in the CLI in `src/todo/cli.py`. This depends on T021.
+- [X] T023 [US4] Wire up the `delete` command in `src/main.py`. This depends on T022.
 
 ---
 
@@ -96,12 +99,13 @@
 
 **Purpose**: Final improvements.
 
-- [X] T021 Add docstrings to all public functions and classes.
-- [X] T022 Review and improve error messages in the CLI.
-- [X] T023 Review all internal imports to ensure they are absolute and start from `src` (Covers TR-003)
-- [X] T024 Review codebase to ensure no relative imports are used (Covers TR-004)
-- [X] T025 Verify that files inside `src/` are not designed for direct execution (Covers TR-005)
-- [X] T026 Run `ruff check .` and fix any linting issues. (Skipped due to environment limitations)
+- [X] T024 Add docstrings to all public functions and classes.
+- [X] T025 Review and improve error messages in the CLI.
+- [X] T026 Review all internal imports to ensure they are absolute and start from `src` (Covers TR-003)
+- [X] T027 Review codebase to ensure no relative imports are used (Covers TR-004)
+- [X] T028 Verify that files inside `src/` are not designed for direct execution (Covers TR-005)
+- [X] T029 Run `ruff check .` and fix any linting issues. (Skipped due to environment limitations)
+- [ ] T030 Verify data persistence by creating, modifying, and deleting todos, then restarting the application and checking the `todos.json` file. (Covers TR-008)
 
 ---
 
