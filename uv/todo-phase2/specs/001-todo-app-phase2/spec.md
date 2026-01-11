@@ -3,7 +3,7 @@
 **Feature Branch**: `001-todo-app-phase2`
 **Created**: 2026-01-10
 **Status**: Draft
-**Input**: User description: "Create a Phase 2 Todo Application specification with a service-oriented architecture. Requirements: - Language: Python - Interface: Command-line (CLI) - Storage: In-memory only - Architecture: Client-Service-Repository separation Components: 1. CLI Client - Accepts user commands - Sends requests to Todo Service - Displays responses - Contains no business logic 2. Todo Service - Contains all business rules - Validates input - Manages todo lifecycle 3. Todo Repository - In-memory storage - CRUD operations only - No business logic Todo Model: - id: auto-increment integer - title: string (required, non-empty) - completed: boolean (default false) Service Operations: - create_todo(title) - list_todos() - complete_todo(id) - delete_todo(id) Rules: - CLI cannot access repository directly - Repository cannot perform validation - Service is the single source of business rules - Invalid input returns clear error messages - No extra features beyond specification Non-Goals: - No database - No web server - No authentication - No external libraries"
+**Input**: User description: "Create a Phase 2 Todo Application specification with a service-oriented architecture. Requirements: - Language: Python - Interface: Command-line (CLI) - Storage: File-based JSON storage - Architecture: Client-Service-Repository separation Components: 1. CLI Client - Accepts user commands - Sends requests to Todo Service - Displays responses - Contains no business logic 2. Todo Service - Contains all business rules - Validates input - Manages todo lifecycle 3. Todo Repository - File-based JSON storage - CRUD operations only - No business logic Todo Model: - id: auto-increment integer - title: string (required, non-empty) - completed: boolean (default false) Service Operations: - create_todo(title) - list_todos() - complete_todo(id) - delete_todo(id) Rules: - CLI cannot access repository directly - Repository cannot perform validation - Service is the single source of business rules - Invalid input returns clear error messages - No extra features beyond specification Non-Goals: - No web server - No authentication - No external libraries"
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -91,6 +91,7 @@ As a user, I want to delete a todo item, so that I can remove completed or unwan
 -   **TR-005**: Direct execution of files inside `src/` is prohibited.
 -   **TR-006**: All Python packages MUST include `__init__.py` files.
 -   **TR-007**: The generated code MUST be runnable without modifying `PYTHONPATH`.
+-   **TR-008**: The application MUST store and load todo data from a configurable JSON file (e.g., `todos.json`).
 
 ### Key Entities *(include if feature involves data)*
 

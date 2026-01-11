@@ -1,19 +1,14 @@
 <!-- Sync Impact Report:
-Version change: [CONSTITUTION_VERSION_OLD] -> 1.0.0
+Version change: 1.0.0 -> 1.0.1
 List of modified principles:
-- [PRINCIPLE_1_NAME] -> Architectural Principles
-- [PRINCIPLE_2_NAME] -> Responsibility Boundaries
-- [PRINCIPLE_3_NAME] -> Simplicity & Scope Control
-- [PRINCIPLE_4_NAME] -> Error Handling Principles
-- [PRINCIPLE_5_NAME] -> Code Quality Rules
-- [PRINCIPLE_6_NAME] -> AI Behavior Constraints
+- Simplicity & Scope Control: Updated to allow file-based persistence.
 Added sections: None
 Removed sections: None
 Templates requiring updates:
-- .specify/templates/plan-template.md: ⚠ pending
-- .specify/templates/spec-template.md: ⚠ pending
-- .specify/templates/tasks-template.md: ⚠ pending
-- .specify/templates/commands/*.md: ⚠ pending
+- .specify/templates/plan-template.md: ⚠ pending (will need to be reviewed for consistency)
+- .specify/templates/spec-template.md: ⚠ pending (already modified for persistence)
+- .specify/templates/tasks-template.md: ⚠ pending (will need to be reviewed for consistency)
+- .specify/templates/commands/*.md: ⚠ pending (will need to be reviewed for consistency)
 Follow-up TODOs: None
 -->
 # Phase 2 Todo Application Constitution
@@ -34,7 +29,7 @@ The CLI MUST only translate user input into service calls and display results.
 
 ### 3. Simplicity & Scope Control
 No features beyond those explicitly defined in the specification are allowed.
-No persistence beyond in-memory storage is permitted.
+Persistence is limited to simple file-based storage (e.g., JSON file).
 No external libraries or frameworks may be introduced.
 
 ### 4. Error Handling Principles
@@ -55,4 +50,4 @@ When ambiguity exists, AI MUST defer to the constitution.
 ## Governance
 This Constitution supersedes all other practices. Amendments require explicit documentation, approval, and a migration plan. All Pull Requests/reviews MUST verify compliance with these principles. Complexity must be justified by business value.
 
-**Version**: 1.0.0 | **Ratified**: 2026-01-10 | **Last Amended**: 2026-01-10
+**Version**: 1.0.1 | **Ratified**: 2026-01-10 | **Last Amended**: 2026-01-11

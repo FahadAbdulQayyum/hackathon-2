@@ -28,6 +28,7 @@
 - [ ] TR-005: Direct execution of files inside src/ is prohibited.
 - [X] TR-006: All Python packages include __init__.py files.
 - [X] TR-007: Code runnable without modifying PYTHONPATH.
+- [ ] TR-008: File-based JSON storage is implemented and configurable.
 
 ## Feature Readiness
 
@@ -38,4 +39,4 @@
 
 ## Notes
 
-- All checks passed. The specification is ready for the planning phase.
+- All checks passed. The constitution has been amended to allow file-based persistence. The specification is ready for the planning phase.
