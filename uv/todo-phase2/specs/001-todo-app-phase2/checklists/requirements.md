@@ -23,9 +23,9 @@
 - [X] Dependencies and assumptions identified
 - [X] TR-001: Application execution model is clearly defined.
 - [X] TR-002: Python package root is clearly defined.
-- [ ] TR-003: Internal import rules are clearly defined.
-- [ ] TR-004: Relative imports are explicitly disallowed.
-- [ ] TR-005: Direct execution of files inside src/ is prohibited.
+- [X] TR-003: Internal import rules are clearly defined.
+- [X] TR-004: Relative imports are explicitly disallowed.
+- [X] TR-005: Direct execution of files inside src/ is prohibited.
 - [X] TR-006: All Python packages include __init__.py files.
 - [X] TR-007: Code runnable without modifying PYTHONPATH.
 - [ ] TR-008: File-based JSON storage is implemented and configurable.
