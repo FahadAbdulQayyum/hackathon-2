@@ -1,44 +1,47 @@
-# Todo Repository Contract
+# Repository Contract: TodoRepository
 
-This document defines the interface for the `TodoRepository`. The repository is responsible for the storage of todo items and provides simple CRUD operations. It contains no business logic.
+This document defines the public interface for the `TodoRepository`. This repository is responsible for data access and contains no business logic.
 
-## Interface
+## Methods
 
 ### `create(todo: Todo) -> Todo`
-
-Saves a new todo item to the storage.
-
--   **Parameters**:
-    -   `todo`: The `Todo` object to save.
--   **Returns**: The saved `Todo` object, possibly with the `id` field populated.
+Creates and stores a new todo item.
+- **Parameters**:
+  - `todo`: The `Todo` object to save.
+- **Returns**: The created `Todo` object with the new `id`.
 
 ### `get_all() -> List[Todo]`
-
-Returns all todo items from the storage.
-
--   **Parameters**: None.
--   **Returns**: A list of `Todo` objects.
+Retrieves all todo items.
+- **Returns**: A list of all `Todo` objects.
 
 ### `get_by_id(id: int) -> Optional[Todo]`
-
-Returns a single todo item by its ID.
-
--   **Parameters**:
-    -   `id`: The ID of the todo to retrieve.
--   **Returns**: The `Todo` object if found, otherwise `None`.
+Retrieves a single todo item by its ID.
+- **Parameters**:
+  - `id`: The ID of the todo.
+- **Returns**: The `Todo` object if found, otherwise `None`.
 
 ### `update(todo: Todo) -> Todo`
-
-Updates an existing todo item in the storage.
-
--   **Parameters**:
-    -   `todo`: The `Todo` object to update.
--   **Returns**: The updated `Todo` object.
+Updates an existing todo item.
+- **Parameters**:
+  - `todo`: The `Todo` object to update.
+- **Returns**: The updated `Todo` object.
+- **Errors**: Raises `ValueError` if the todo is not found.
 
 ### `delete(id: int) -> None`
+Deletes a todo item by its ID.
+- **Parameters**:
+  - `id`: The ID of the todo to delete.
+- **Errors**: Raises `ValueError` if the todo is not found.
 
-Deletes a todo item from the storage.
+### `_load_todos_from_file(file_path: str) -> Dict[int, Todo]`
+Loads todo items from a JSON file.
+- **Parameters**:
+  - `file_path`: The path to the JSON file.
+- **Returns**: A dictionary of Todo objects, keyed by ID.
 
--   **Parameters**:
-    -   `id`: The ID of the todo to delete.
--   **Returns**: None.
+### `_save_todos_to_file(todos: Dict[int, Todo], file_path: str) -> None`
+Saves todo items to a JSON file.
+- **Parameters**:
+  - `todos`: A dictionary of Todo objects to save.
+  - `file_path`: The path to the JSON file.
+- **Returns**: None.

@@ -217,6 +217,7 @@ Auto-generated from all feature plans. Last updated: 2026-01-10
 ## Active Technologies
 
 - Python 3.11 (001-todo-app-phase2)
+- File-based JSON storage (001-todo-app-phase2)
 
 ## Project Structure
 
